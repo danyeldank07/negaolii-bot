@@ -24,8 +24,8 @@ flask_thread = threading.Thread(target=run_flask)
 flask_thread.daemon = True
 flask_thread.start()
 
-TELEGRAM_TOKEN = "8784683939:AAEMtVDcUqNF97iEmYSb5Efof6i8gYptqnc"
-GROQ_API_KEY = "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"
+TELEGRAM_TOKEN = ""
+GROQ_API_KEY = ""
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 TELEGRAM_URL = "https://api.telegram.org/bot" + TELEGRAM_TOKEN
 IMAGE_API = "https://image.pollinations.ai/prompt/"
